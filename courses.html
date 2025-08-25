@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>All Courses | Eduverse</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="courses.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Eduverse</div>
+    <nav class="nav-links">
+    <a href="edu.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Hero -->
+  <section class="courses-hero">
+    <div class="hero-inner">
+      <h1>Explore Our Courses</h1>
+      <p>Learn industry-ready skills with expert-led, project-based learning.</p>
+    </div>
+  </section>
+
+  <!-- Courses Grid -->
+  <section class="all-courses">
+    <div class="topbar">
+      <h2>All Programs</h2>
+      <p>Choose a track and start learning today.</p>
+    </div>
+
+    <div class="course-grid">
+
+      <!-- Web Development -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Web Development">
+        <div class="course-body">
+          <span class="badge">Development</span>
+          <h3>Web Development</h3>
+          <p>Build modern responsive websites using HTML, CSS & JavaScript.</p>
+          <div class="actions">
+            <a class="btn" href="web-development.html">Details</a>
+            <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Data Science -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1581091215367-59abf34f67b6" alt="Data Science">
+        <div class="course-body">
+          <span class="badge">Data</span>
+          <h3>Data Science</h3>
+          <p>Analyze data with Python, Pandas, visualization & ML basics.</p>
+          <div class="actions">
+            <a class="btn" href="datascience.html">Details</a>
+           <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI & ML -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" alt="AI & ML">
+        <div class="course-body">
+          <span class="badge">AI/ML</span>
+          <h3>AI & Machine Learning</h3>
+          <p>Learn supervised/unsupervised learning and build ML models.</p>
+          <div class="actions">
+            <a class="btn" href="ai-ml.html">Details</a>
+            <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cyber Security -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367e" alt="Cyber Security">
+        <div class="course-body">
+          <span class="badge">Security</span>
+          <h3>Cyber Security</h3>
+          <p>Secure networks, apps & data. Learn ethical hacking basics.</p>
+          <div class="actions">
+            <a class="btn" href="cyber-security.html">Details</a>
+          <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- App Development -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f" alt="App Development">
+        <div class="course-body">
+          <span class="badge">Mobile</span>
+          <h3>App Development</h3>
+          <p>Create Android/iOS apps and learn modern app architectures.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+          <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cloud Computing -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31" alt="Cloud Computing">
+        <div class="course-body">
+          <span class="badge">Cloud</span>
+          <h3>Cloud Computing</h3>
+          <p>Get started with AWS, Azure & GCP. Deploy and scale apps.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+            <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Graphic Design -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1587614382346-4ec72e2d9f7b" alt="Graphic Design">
+        <div class="course-body">
+          <span class="badge">Design</span>
+          <h3>Graphic Design</h3>
+          <p>Master Photoshop/Illustrator and design stunning visuals.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+            <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Digital Marketing -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8" alt="Digital Marketing">
+        <div class="course-body">
+          <span class="badge">Marketing</span>
+          <h3>Digital Marketing</h3>
+          <p>Learn SEO, ads, analytics & social media growth.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+           <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- UI/UX Design -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1603575449299-b5d26f4ec4f1" alt="UI/UX">
+        <div class="course-body">
+          <span class="badge">Design</span>
+          <h3>UI/UX Design</h3>
+          <p>Research, wireframes, prototyping & usability testing.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+           <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DevOps -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31" alt="DevOps">
+        <div class="course-body">
+          <span class="badge">Cloud</span>
+          <h3>DevOps</h3>
+          <p>CI/CD, Docker, Kubernetes and automation workflows.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+           <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DSA -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d" alt="DSA">
+        <div class="course-body">
+          <span class="badge">Core CS</span>
+          <h3>Data Structures & Algorithms</h3>
+          <p>Crack coding interviews with DSA & patterns.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+          <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blockchain -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1523966211575-eb4a01e7dd51" alt="Blockchain">
+        <div class="course-body">
+          <span class="badge">Advanced</span>
+          <h3>Blockchain Basics</h3>
+          <p>Understand blockchain, wallets, and smart contracts.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+             <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cyber Forensics -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87" alt="Cyber Forensics">
+        <div class="course-body">
+          <span class="badge">Security</span>
+          <h3>Cyber Forensics</h3>
+          <p>Investigate incidents and perform evidence analysis.</p>
+          <div class="actions">
+            <a class="btn" href="#">Details</a>
+            <a class="btn enroll" href="enroll.html">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Eduverse. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

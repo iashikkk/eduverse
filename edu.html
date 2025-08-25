@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eduverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Eduverse</div>
+    <nav class="nav-links">
+    <a href="edu.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Eduverse</h1>
+      <p>Your gateway to online learning 🚀</p>
+      <button class="cta-btn" onclick="exploreCourses()">Explore Courses</button>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Learning">
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="courses">
+    <h2>Our Courses</h2>
+    <div class="course-container">
+      
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Web Dev">
+        <h3>Web Development</h3>
+        <p>Learn to build modern websites with HTML, CSS, and JS.</p>
+        <a href="web-development.html" class="btn">Course Details</a>
+        <a href="enroll.html?course=Web Development" class="btn enroll">Enroll</a>
+      </div>
+
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1581091215367-59abf34f67b6" alt="Data Science">
+        <h3>Data Science</h3>
+        <p>Explore data analysis, Python, and machine learning.</p>
+        <a href="datascience.html" class="btn">Course Details</a>
+        <a href="enroll.html?course=Data Science" class="btn enroll">Enroll</a>
+      </div>
+
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" alt="AI ML">
+        <h3>AI & ML</h3>
+        <p>Dive into artificial intelligence and machine learning.</p>
+        <a href="ai-ml.html" class="btn">Course Details</a>
+        <a href="enroll.html?course=AI & ML" class="btn enroll">Enroll</a>
+      </div>
+
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367e" alt="Cyber Security">
+        <h3>Cyber Security</h3>
+        <p>Protect systems, networks, and data from cyber threats.</p>
+        <a href="cyber-security.html" class="btn">Course Details</a>
+        <a href="enroll.html?course=Cyber Security" class="btn enroll">Enroll</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:support@eduverse.com">support@eduverse.com</a></p>
+  
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Eduverse. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

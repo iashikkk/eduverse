@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enrollment Confirmation - Eduverse</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Eduverse</div>
+    <nav class="nav-links">
+       <a href="edu.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <div class="dark-mode-toggle" onclick="toggleDarkMode()">🌙</div>
+  </header>
+
+  <section class="confirmation">
+    <h2>Enrollment Successful! 🎉</h2>
+    <p id="confirm-msg"></p>
+    <a href="edu.html" class="cta-btn">Back to Home</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Eduverse. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const enrollData = JSON.parse(localStorage.getItem('enrollData'));
+    if(enrollData){
+      document.getElementById('confirm-msg').innerText = `Thank you ${enrollData.name} for enrolling in ${enrollData.course}. We will contact you at ${enrollData.email} shortly.`;
+      localStorage.removeItem('enrollData');
+    }
+  </script>
+</body>
+</html>
